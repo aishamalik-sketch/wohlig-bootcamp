@@ -1,0 +1,7 @@
+Classify the customer support ticket below into exactly one of these 8 categories:
+Refund, Shipping, Login, Payment, Account, Product Quality, Order Change, Other
+
+Respond with only the category name and nothing else.
+
+Ticket: {ticket_text}
+Category:

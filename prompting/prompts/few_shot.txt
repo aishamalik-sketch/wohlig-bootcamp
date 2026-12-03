@@ -1,0 +1,22 @@
+Classify the customer support ticket into exactly one of these 8 categories:
+Refund, Shipping, Login, Payment, Account, Product Quality, Order Change, Other
+
+Respond with only the category name and nothing else.
+
+Ticket: I returned the shoes two weeks ago and still haven't got my money back.
+Category: Refund
+
+Ticket: My parcel says "out for delivery" since Monday but nothing has arrived.
+Category: Shipping
+
+Ticket: The password reset email never shows up, so I can't sign in.
+Category: Login
+
+Ticket: My card was declined at checkout even though it has enough balance.
+Category: Payment
+
+Ticket: The blender stopped working after three days of normal use.
+Category: Product Quality
+
+Ticket: {ticket_text}
+Category:

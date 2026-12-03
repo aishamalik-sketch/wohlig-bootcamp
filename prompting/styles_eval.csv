@@ -1,0 +1,31 @@
+ticket_id,ticket_text,ground_truth,zero_shot_pred,few_shot_pred,role_based_pred,zero_correct,few_correct,role_correct
+T01,I returned my jacket 10 days ago and the tracking shows delivered to your warehouse. Where is my refund?,Refund,Refund,Refund,Refund,True,True,True
+T02,"Please refund my order #4521, the item was not what I expected and I want my money back.",Refund,Refund,Refund,Refund,True,True,True
+T03,You promised a refund within 5 business days. It's been 3 weeks. What is going on?,Refund,Refund,Refund,Refund,True,True,True
+T04,I was charged twice for the same order and I want one of the charges refunded.,Refund,Refund,Payment,Refund,True,False,True
+T05,My package was supposed to arrive last Friday and the tracking hasn't updated in 6 days.,Shipping,Shipping,Shipping,Shipping,True,True,True
+T06,The courier marked my order as delivered but I never received anything.,Shipping,Shipping,Shipping,Shipping,True,True,True
+T07,Can you ship to a PO box? Checkout won't accept my address.,Shipping,Shipping,Shipping,Shipping,True,True,True
+T08,How much is international shipping to Canada and how long does it take?,Shipping,Shipping,Shipping,Shipping,True,True,True
+T09,I keep getting 'invalid credentials' even though I'm sure my password is right.,Login,Login,Login,Login,True,True,True
+T10,I never receive the 2FA code on my phone so I can't sign in.,Login,Login,Login,Login,True,True,True
+T11,The app crashes on the login screen every time I tap Sign In.,Login,Login,Login,Login,True,True,True
+T12,My account is locked after too many attempts. How do I unlock it?,Login,Login,Account,Login,True,False,True
+T13,My UPI payment was debited but the order shows payment pending.,Payment,Payment,Payment,Payment,True,True,True
+T14,Checkout rejects my credit card with an unknown error.,Payment,Payment,Payment,Payment,True,True,True
+T15,Can I pay using cash on delivery or split the payment across two cards?,Payment,Payment,Payment,Payment,True,True,True
+T16,The invoice shows the wrong GST amount for my purchase.,Payment,Payment,Payment,Refund,True,True,False
+T17,Please change the email address on my profile to my new work email.,Account,Account,Account,Account,True,True,True
+T18,I want to permanently delete my account and all my data.,Account,Account,Account,Account,True,True,True
+T19,How do I update my saved delivery addresses in my profile?,Account,Account,Account,Account,True,True,True
+T20,I'd like to merge my two accounts into one.,Account,Account,Account,Account,True,True,True
+T21,The screen of the phone I received has a crack on the corner.,Product Quality,Product Quality,Product Quality,Product Quality,True,True,True
+T22,The t-shirt shrank two sizes after one wash and the colour faded.,Product Quality,Product Quality,Product Quality,Product Quality,True,True,True
+T23,My headphones stopped charging after a week of use.,Product Quality,Product Quality,Product Quality,Product Quality,True,True,True
+T24,"The box arrived with a missing part, so I can't assemble the table.",Product Quality,Product Quality,Product Quality,Product Quality,True,True,True
+T25,I ordered the wrong size. Can I switch from M to L before it ships?,Order Change,Order Change,Order Change,Order Change,True,True,True
+T26,"Please cancel my order #7788, I found it cheaper elsewhere.",Order Change,Order Change,Order Change,Order Change,True,True,True
+T27,Can I add one more item to my existing order before dispatch?,Order Change,Order Change,Order Change,Order Change,True,True,True
+T28,Do you have a physical store in Bengaluru I can visit?,Other,Other,Other,Other,True,True,True
+T29,I'd like to give feedback: your website's new design is great!,Other,Other,Other,Other,True,True,True
+T30,Are you hiring for a marketing role right now?,Other,Other,Other,Other,True,True,True
